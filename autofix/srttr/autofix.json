@@ -44,12 +44,12 @@
         {
           "offset": "0x8b1213",
           "expect": "f3 0f 11 83 d8 00 00 00",
-          "replace": "f3 0f 11 83 b0 01 00 00"
+          "replace": "f3 0f 11 83 d4 01 00 00"
         },
         {
           "offset": "0x8b1231",
           "expect": "f3 0f 11 83 fc 00 00 00",
-          "replace": "f3 0f 11 83 d4 01 00 00"
+          "replace": "f3 0f 11 83 b0 01 00 00"
         },
         {
           "offset": "0x8b123f",
@@ -84,17 +84,22 @@
         {
           "offset": "0x8b12f7",
           "expect": "0f 57 cd",
-          "replace": "0f 1f 00"
+          "replace": "0f 28 d4"
         },
         {
           "offset": "0x8b1304",
           "expect": "f3 0f 11 8b 84 02 00 00",
-          "replace": "48 f7 d9 90 90 90 90 90"
+          "replace": "90 90 90 90 90 90 90 90"
+        },
+        {
+          "offset": "0x8b1319",
+          "expect": "f3 0f 5c c4",
+          "replace": "f3 0f 5c d0"
         },
         {
           "offset": "0x8b131d",
           "expect": "f3 0f 11 83 80 02 00 00",
-          "replace": "f3 0f 11 83 44 02 00 00"
+          "replace": "f3 0f 11 93 44 02 00 00"
         },
         {
           "offset": "0x8b133d",
@@ -119,16 +124,21 @@
         {
           "offset": "0x8b1366",
           "expect": "f3 0f 11 8b 44 02 00 00",
-          "replace": "48 f7 d9 90 90 90 90 90"
+          "replace": "90 90 90 90 90 90 90 90"
+        },
+        {
+          "offset": "0x8b137b",
+          "expect": "f3 0f 5c c4",
+          "replace": "f3 0f 5c d0"
         },
         {
           "offset": "0x8b137f",
           "expect": "f3 0f 11 83 40 02 00 00",
-          "replace": "f3 0f 11 83 84 02 00 00"
+          "replace": "f3 0f 11 93 84 02 00 00"
         }
       ],
       "expected_original_sha256": "caee55ed9a29689070c53daa35cb4170047c7f1b86e71e9b421cb58e5d11df56",
-      "expected_result_sha256": "8183d9c716893b7b3e10fc9b8f60830b165a92197419e17cb16175195e2c7a7a"
+      "expected_result_sha256": "8a415db8a39ae5dcae55f3d02b94bca0ded39f44d90f115b704d4119c8f9d9e9"
     }
   ],
   "config": [
