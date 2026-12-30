@@ -114,7 +114,7 @@
         {
           "offset": "0x8b1359",
           "expect": "0f 57 cd",
-          "replace": "0f 1f 00"
+          "replace": "0f 28 d4"
         },
         {
           "offset": "0x8b1363",
