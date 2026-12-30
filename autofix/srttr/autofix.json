@@ -138,7 +138,7 @@
         }
       ],
       "expected_original_sha256": "caee55ed9a29689070c53daa35cb4170047c7f1b86e71e9b421cb58e5d11df56",
-      "expected_result_sha256": "8a415db8a39ae5dcae55f3d02b94bca0ded39f44d90f115b704d4119c8f9d9e9"
+      "expected_result_sha256": "1414303e8fc8f75d8d943f35489322be96559d1228120796c3d87e96940033fe"
     }
   ],
   "config": [
