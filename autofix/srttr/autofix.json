@@ -89,7 +89,7 @@
         {
           "offset": "0x8b1304",
           "expect": "f3 0f 11 8b 84 02 00 00",
-          "replace": "f3 0f 11 8b 40 02 00 00"
+          "replace": "48 f7 d9 90 90 90 90 90"
         },
         {
           "offset": "0x8b131d",
@@ -119,7 +119,7 @@
         {
           "offset": "0x8b1366",
           "expect": "f3 0f 11 8b 44 02 00 00",
-          "replace": "f3 0f 11 8b 80 02 00 00"
+          "replace": "48 f7 d9 90 90 90 90 90"
         },
         {
           "offset": "0x8b137f",
@@ -128,7 +128,7 @@
         }
       ],
       "expected_original_sha256": "caee55ed9a29689070c53daa35cb4170047c7f1b86e71e9b421cb58e5d11df56",
-      "expected_result_sha256": "64e332e2ee4fdf33c51d04d9277ac11fb21ace636ec9f267f07c52a1f717f800"
+      "expected_result_sha256": "8183d9c716893b7b3e10fc9b8f60830b165a92197419e17cb16175195e2c7a7a"
     }
   ],
   "config": [
