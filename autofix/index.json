@@ -7,9 +7,10 @@
       "game": "Saints Row: The Third Remastered",
       "folder": "srttr-steam-res",
       "steam_app_id": 978300,
-      "description": "res fix",
+      "description": "res + controller fix",
       "files": [
-        "app/display.ini"
+        "app/display.ini",
+        "app/SRTTR.exe"
       ]
     }
   ]

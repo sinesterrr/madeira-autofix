@@ -4,13 +4,25 @@
   "game": "Saints Row: The Third Remastered",
   "folder": "srttr-steam-res",
   "steam_app_id": 978300,
-  "description": "res fix",
+  "description": "res + controller fix",
   "files": [
     {
       "path": "app/display.ini",
       "source": "files/display.ini",
       "expected_original_sha256": "4832ebffb94cc290d8c0c2f910d298236a1c2aa7c8470359615a98acd60971e0",
       "expected_result_sha256": "104ad60a7053ac5f201855f8f5e6ea15b8c42ff404cdb93d0c681b6b55fcf838"
+    },
+    {
+      "path": "app/SRTTR.exe",
+      "expected_original_sha256": "f23be8b32759ec708a896f2f9c8ea35b99213ed3ef1de9f75b99bebfeee7996a",
+      "expected_result_sha256": "1c610b3661a9b0783d330739700f89b916b4db393f349e6aba28e10d3bdbe966",
+      "edits": [
+        {
+          "offset": 8813269,
+          "expect": "74 49",
+          "replace": "90 90"
+        }
+      ]
     }
   ]
 }
