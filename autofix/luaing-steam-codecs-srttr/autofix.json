@@ -80,7 +80,7 @@
     {
       "path": "C:/Program Files (x86)/Steam/OpenSteamTool.dll",
       "source": "files/OpenSteamTool.dll",
-      "expected_result_sha256": "f0f1ae15645b4e518772192d1080904bfa9925290deb99b72f69b4d8a47e1f26"
+      "expected_result_sha256": "f75045e5b218795f844c55edbf6cf22b4711591422117ac84dc817b5439db491"
     }
   ],
   "config": [],
