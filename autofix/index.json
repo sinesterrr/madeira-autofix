@@ -1,4 +1,29 @@
 {
   "format": 1,
-  "autofixes": []
+  "autofixes": [
+    {
+      "id": "luaing-steam-codecs",
+      "title": "Luaing Steam codec libraries (test)",
+      "game": "Broforce",
+      "folder": "luaing-steam-codecs",
+      "steam_app_id": 274190,
+      "description": "Installs Steam client codec and libusb DLLs that Valve ships beside steamui.dll and video64.dll. BetterSteamTools loads steamui.dll inside Madeira Dock, and without these DLLs its hook initialization fails and Steam never confirms a Luaing licence. Use Remove autofix to delete them.",
+      "files": [
+        "C:/Program Files (x86)/Steam/aom.dll",
+        "C:/Program Files (x86)/Steam/dav1d.dll",
+        "C:/Program Files (x86)/Steam/libavcodec-62.dll",
+        "C:/Program Files (x86)/Steam/libavfilter-11.dll",
+        "C:/Program Files (x86)/Steam/libavformat-62.dll",
+        "C:/Program Files (x86)/Steam/libavif-16.dll",
+        "C:/Program Files (x86)/Steam/libavutil-60.dll",
+        "C:/Program Files (x86)/Steam/libpng16-16.dll",
+        "C:/Program Files (x86)/Steam/libpyrowave-shared-1.dll",
+        "C:/Program Files (x86)/Steam/libswresample-6.dll",
+        "C:/Program Files (x86)/Steam/libswscale-9.dll",
+        "C:/Program Files (x86)/Steam/libusb-1.0.dll",
+        "C:/Program Files (x86)/Steam/libx264-142.dll.crypt",
+        "C:/Program Files (x86)/Steam/libx264-142.dll.md5"
+      ]
+    }
+  ]
 }
