@@ -265,6 +265,10 @@ To add a file that is not in the game folder yet (for example Microsoft's x64
 - `apply_autofix` returns `created_files`; `remove_autofix` deletes created files
   (recorded as `kind: "created"`) and restores replaced/edited files from backup.
 
+## Pro tips
+
+- Madeira allows **one game launch per app run**. Once you begin the game and close it, you cannot begin it again from AutoFix. The user must swipe Madeira out of the app switcher, open it again and turn AutoFix back on (it turns off). Plan tests with this in mind.
+
 ## Typical bring-up loop
 
 1. `get_game_info`, `get_jit_status`, `get_logs`, `list_files` — understand the game and
