@@ -1,11 +1,11 @@
 {
   "format": 1,
   "id": "luaing-steam-codecs-srttr",
-  "title": "Luaing Steam codec libraries (Saints Row)",
+  "title": "Luaing Steam codec libraries + SteamStub test DLL (Saints Row)",
   "game": "Saints Row: The Third Remastered",
   "folder": "luaing-steam-codecs-srttr",
   "steam_app_id": 978300,
-  "description": "Installs Steam client codec and libusb DLLs that Valve ships beside steamui.dll and video64.dll. BetterSteamTools loads steamui.dll inside Madeira Dock, and without these DLLs its hook initialization fails and Steam never confirms a Luaing licence. Use Remove autofix to delete them.",
+  "description": "Installs Steam client codec and libusb DLLs that Valve ships beside steamui.dll and video64.dll, plus a TEMP TEST OpenSteamTool.dll for Madeira Dock. The test DLL keeps the IsSteamHost patch and makes GetActiveUser ignore the missing ActiveProcess Universe value so OpenSteamTool can forge a SteamStub AppTicket from Steam/userdata/<accountid>/config/localconfig.vdf apptickets. Remove your Luaing Online Fix first, apply this, launch SRTTR. Use Remove autofix to restore the normal OpenSteamTool.dll and delete the codec DLLs.",
   "files": [
     {
       "path": "C:/Program Files (x86)/Steam/aom.dll",
@@ -76,6 +76,11 @@
       "path": "C:/Program Files (x86)/Steam/libx264-142.dll.md5",
       "source": "files/libx264-142.dll.md5",
       "expected_result_sha256": "747ad5c871779e814b7595b66e54e19dcdeaeb0522f5841eeeea716b84c3d28b"
+    },
+    {
+      "path": "C:/Program Files (x86)/Steam/OpenSteamTool.dll",
+      "source": "files/OpenSteamTool.dll",
+      "expected_result_sha256": "f0f1ae15645b4e518772192d1080904bfa9925290deb99b72f69b4d8a47e1f26"
     }
   ],
   "config": [],
