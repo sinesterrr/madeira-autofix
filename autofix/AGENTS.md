@@ -233,6 +233,7 @@ Manifest rules:
 - Commit and **push to `main`** before calling `refresh_autofixes` / `apply_autofix`;
   Madeira fetches raw GitHub and cache-busts with `?t=`.
 - The app shows the files listed in `index.json` and calls the result an **autofix**.
+- Keep catalog `description` short and simple, e.g. `res fix`.
 - Originals are backed up in `drive_c/backups/<GameName>/`; tell the user they can
   use **Remove autofix** to restore them.
 - `applied.json` stores portable paths (drive-relative target and backup relative to

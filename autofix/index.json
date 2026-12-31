@@ -1,4 +1,16 @@
 {
   "format": 1,
-  "autofixes": []
+  "autofixes": [
+    {
+      "id": "saints-row-steam-res-fix",
+      "title": "Saints Row: The Third Remastered",
+      "game": "Saints Row: The Third Remastered",
+      "folder": "srttr-steam-res",
+      "steam_app_id": 978300,
+      "description": "res fix",
+      "files": [
+        "app/display.ini"
+      ]
+    }
+  ]
 }
