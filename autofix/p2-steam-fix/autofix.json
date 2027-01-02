@@ -4,7 +4,7 @@
   "game": "Prototype 2",
   "folder": "p2-steam-fix",
   "steam_app_id": 115320,
-  "description": "audio + res fix",
+  "description": "res + english fix",
   "files": [
     {
       "path": "Prototype 2/prototype2engine.dll",
@@ -17,6 +17,18 @@
       ],
       "expected_original_sha256": "c3d51d6355387963a63cbac058381b8fd1ce39f51088fa50276a49285ee94174",
       "expected_result_sha256": "052ccc816a586796c5f303ef406299c2870f60d5e4221311b148983c77b53510"
+    },
+    {
+      "path": "Prototype 2/skuinfo.p3d",
+      "source": "files/skuinfo.p3d",
+      "expected_original_sha256": "dffa617d1dda5eb54288ea1536e9015163efa7aacf89956adcfdc8a6353815aa",
+      "expected_result_sha256": "90f4f8287dc18a65cff5c2d3ad813694f54d2da1dd4720072a2b022fb05218e0"
+    },
+    {
+      "path": "Prototype 2/cementfiles.p3d",
+      "source": "files/cementfiles.p3d",
+      "expected_original_sha256": "b4047429f1bc10ad739989eac5ad3959753a1f7bc14a2ba07712e47c19d082a3",
+      "expected_result_sha256": "0861f3668f65b451c22c1cc6f12a68a712b782a29b2c23d0040d5325bbdb4927"
     }
   ],
   "config": [

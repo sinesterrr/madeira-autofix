@@ -19,9 +19,11 @@
       "game": "Prototype 2",
       "folder": "p2-steam-fix",
       "steam_app_id": 115320,
-      "description": "audio + res fix",
+      "description": "res + english fix",
       "files": [
-        "Prototype 2/prototype2engine.dll"
+        "Prototype 2/prototype2engine.dll",
+        "Prototype 2/skuinfo.p3d",
+        "Prototype 2/cementfiles.p3d"
       ]
     }
   ]
