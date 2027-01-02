@@ -21,7 +21,7 @@
       "steam_app_id": 115320,
       "description": "audio + res fix",
       "files": [
-        "Prototype 2/xaudio2_3.dll"
+        "Prototype 2/prototype2engine.dll"
       ]
     }
   ]

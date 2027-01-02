@@ -7,14 +7,22 @@
   "description": "audio + res fix",
   "files": [
     {
-      "path": "Prototype 2/xaudio2_3.dll",
-      "source": "files/xaudio2_3.dll",
-      "create": true,
-      "expected_result_sha256": "04dec9d7c68962e01efec0aac0ef7a3499bc4c16e8a41bd61fe6641da48d7dcc"
+      "path": "Prototype 2/prototype2engine.dll",
+      "edits": [
+        {
+          "offset": "0xb0f160",
+          "expect": "7a635e4cc716e34d9c465ed22181962d",
+          "replace": "8586505a54a2ba4f9b829a24b00306af"
+        },
+        {
+          "offset": "0xcba2c0",
+          "expect": "80020000e00100002003000058020000000400000003000000050000d00200000005000020030000000500000004000050050000000300005605000000030000a005000084030000400600008403000040060000b0040000900600001a040000800700003804000080070000b0040000",
+          "replace": "80050000880200008005000088020000800500008802000080050000880200008005000088020000800500008802000080050000880200008005000088020000800500008802000080050000880200008005000088020000800500008802000080050000880200008005000088020000"
+        }
+      ],
+      "expected_original_sha256": "c3d51d6355387963a63cbac058381b8fd1ce39f51088fa50276a49285ee94174",
+      "expected_result_sha256": "19f869a491e1db62655f37c24744ce11fbc5ef8307c071b21dea5015ac892834"
     }
   ],
-  "config": [
-    "env.MADEIRA_CHILD_ARGS = prototype2.exe Resolution=1408x648@60",
-    "env.WINEDLLOVERRIDES = dwmapi=n,b;xinput1_4=n,b;xaudio2_3=n,b"
-  ]
+  "config": []
 }
