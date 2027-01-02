@@ -27,8 +27,8 @@
     {
       "path": "Prototype 2/cementfiles.p3d",
       "source": "files/cementfiles.p3d",
-      "expected_original_sha256": "b4047429f1bc10ad739989eac5ad3959753a1f7bc14a2ba07712e47c19d082a3",
-      "expected_result_sha256": "0861f3668f65b451c22c1cc6f12a68a712b782a29b2c23d0040d5325bbdb4927"
+      "expected_original_sha256": "937b36662d3b17e17354cbc88cc88d8cfddd3b16888b703f8af18a8b8bf37140",
+      "expected_result_sha256": "d000e1c9024a2611606df7d6f59aa8c114d6d7c1d5d33aea2cc1a60f8496004f"
     }
   ],
   "config": [
