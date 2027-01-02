@@ -1,0 +1,20 @@
+{
+  "id": "prototype2-steam-fix",
+  "title": "Prototype 2",
+  "game": "Prototype 2",
+  "folder": "p2-steam-fix",
+  "steam_app_id": 115320,
+  "description": "audio + res fix",
+  "files": [
+    {
+      "path": "Prototype 2/xaudio2_3.dll",
+      "source": "files/xaudio2_3.dll",
+      "create": true,
+      "expected_result_sha256": "04dec9d7c68962e01efec0aac0ef7a3499bc4c16e8a41bd61fe6641da48d7dcc"
+    }
+  ],
+  "config": [
+    "env.MADEIRA_CHILD_ARGS = prototype2.exe Resolution=1408x648@60",
+    "env.WINEDLLOVERRIDES = dwmapi=n,b;xinput1_4=n,b;xaudio2_3=n,b"
+  ]
+}

@@ -12,6 +12,17 @@
         "app/display.ini",
         "app/SRTTR.exe"
       ]
+    },
+    {
+      "id": "prototype2-steam-fix",
+      "title": "Prototype 2",
+      "game": "Prototype 2",
+      "folder": "p2-steam-fix",
+      "steam_app_id": 115320,
+      "description": "audio + res fix",
+      "files": [
+        "Prototype 2/xaudio2_3.dll"
+      ]
     }
   ]
 }
